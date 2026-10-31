@@ -1,0 +1,147 @@
+
+/* HOME PAGE DESIGN */
+
+#home {
+  position: relative;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  padding: 60px 8%;
+  background-color: #1c1c1c;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* BACKGROUND GLOWING SPIRAL EFFECT */
+
+#home::before {
+  content: "";
+  position: absolute;
+  width: 650px;
+  height: 650px;
+  right: 5%;
+  top: -10%;
+  border-radius: 50%;
+  background: repeating-radial-gradient(
+    ellipse,
+    transparent 0px,
+    transparent 12px,
+    rgba(255, 40, 110, 0.22) 13px,
+    transparent 15px
+  );
+  transform: rotate(-25deg) scaleX(1.2);
+  filter: blur(1px);
+  z-index: -1;
+}
+
+/* HOME CONTENT */
+
+.home-content {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+}
+
+.code-label {
+  display: block;
+  color: #777;
+  font-size: 13px;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.home-content h1 {
+  color: #ffffff;
+  font-size: clamp(42px, 6vw, 75px);
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -3px;
+  margin-bottom: 20px;
+}
+
+.highlight {
+  color: #ff286e;
+  text-shadow: 3px 0 #00e6c3;
+}
+
+.home-role {
+  color: #999;
+  font-size: 14px;
+  letter-spacing: 3px;
+  margin-bottom: 40px;
+}
+
+/* CONTACT BUTTON */
+
+.home-button {
+  display: inline-block;
+  padding: 15px 35px;
+  color: #00e6c3;
+  border: 1px solid #00e6c3;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 2px;
+  transition: 0.3s ease;
+}
+.home-title-role {
+  font-size: 0.55em;
+  letter-spacing: 0;
+}
+.home-button:hover {
+  background-color: #00e6c3;
+  color: #1c1c1c;
+}
+
+/* SCROLL INDICATOR */
+
+.scroll-text {
+  position: absolute;
+  bottom: 25px;
+  right: 30px;
+  color: #999;
+  font-size: 12px;
+  writing-mode: vertical-rl;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  #home {
+    min-height: 80vh;
+    padding: 50px 6%;
+  }
+
+  #home::before {
+    width: 400px;
+    height: 400px;
+    right: -45%;
+    top: 5%;
+  }
+
+  .home-content h1 {
+    letter-spacing: -1px;
+  }
+
+  .home-role {
+    font-size: 13px;
+    letter-spacing: 1px;
+  }
+
+  .scroll-text {
+    right: 12px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .home-content h1 {
+    font-size: 38px;
+  }
+
+  .home-button {
+    padding: 12px 25px;
+  }
+
+}

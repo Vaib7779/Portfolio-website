@@ -1,0 +1,170 @@
+
+/* ============================= */
+/* CONTACT SECTION */
+/* ============================= */
+
+#contact {
+  position: relative;
+  min-height: 80vh;
+  padding: 90px 8%;
+
+  background-color: #1c1c1c;
+  color: #ffffff;
+  text-align: left;
+
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* RADIAL SPIRAL BACKGROUND */
+
+#contact::before {
+  content: "";
+  position: absolute;
+
+  width: 650px;
+  height: 650px;
+
+  right: 5%;
+  top: -10%;
+
+  border-radius: 50%;
+
+  background: repeating-radial-gradient(
+    ellipse,
+    transparent 0px,
+    transparent 12px,
+    rgba(255, 40, 110, 0.22) 13px,
+    transparent 15px
+  );
+
+  transform: rotate(-25deg) scaleX(1.2);
+  filter: blur(1px);
+
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* CONTACT HEADING */
+
+#contact h2 {
+  font-size: 40px;
+  color: #ff286e;
+  margin-bottom: 25px;
+}
+
+/* INTRODUCTION */
+
+#contact > div:first-child p {
+  color: #c5c5c5;
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+
+/* CONTACT DETAILS BOX */
+
+.contact-details {
+  position: relative;
+  max-width: 1300px;
+  margin: auto;
+  padding: 35px;
+
+  background: rgba(41, 41, 41, 0.85);
+
+  border: 1px solid #444;
+  border-left: 4px solid #ff286e;
+  border-radius: 10px;
+
+  text-align: left;
+  backdrop-filter: blur(8px);
+
+  transition: 0.3s ease;
+}
+
+/* CONTACT INFORMATION */
+
+.contact-details p {
+  color: #c5c5c5;
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+  overflow-wrap: anywhere;
+}
+
+.contact-details p:last-child {
+  margin-bottom: 0;
+}
+
+.contact-details strong {
+  color: #afc2bf;
+  margin-right: 8px;
+}
+
+/* LINKS */
+
+.contact-details a {
+  color: #ecf1f1;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.contact-details a:hover {
+  color: #ff286e;
+  text-decoration: underline;
+}
+
+/* HOVER EFFECT */
+
+.contact-details:hover {
+  border-color: #00e6c3;
+  box-shadow: 0 10px 30px rgba(0, 230, 195, 0.08);
+  transform: translateY(-4px);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  #contact {
+    padding: 60px 5%;
+  }
+
+  #contact::before {
+    width: 400px;
+    height: 400px;
+    right: -45%;
+    top: 5%;
+  }
+
+  #contact h2 {
+    font-size: 32px;
+  }
+
+  #contact > div:first-child p {
+    font-size: 15px;
+  }
+
+  .contact-details {
+    padding: 22px;
+  }
+
+  .contact-details p {
+    font-size: 14px;
+  }
+
+}
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 480px) {
+
+  #contact h2 {
+    font-size: 28px;
+  }
+
+  .contact-details {
+    padding: 18px;
+  }
+
+}
